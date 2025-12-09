@@ -1,0 +1,120 @@
+<svg width="600" height="900" viewBox="0 0 600 900" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <!-- 温暖明快的渐变背景 -->
+        <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#FFB75E;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#ED8F03;stop-opacity:1" />
+        </linearGradient>
+        
+        <!-- 书本阴影 -->
+        <filter id="shadow">
+            <feDropShadow dx="0" dy="8" stdDeviation="12" flood-opacity="0.3"/>
+        </filter>
+    </defs>
+
+    <!-- 背景 -->
+    <rect width="600" height="900" fill="url(#bgGradient)"/>
+
+    <!-- 装饰性圆点 -->
+    <circle cx="80" cy="120" r="30" fill="#FFFFFF" opacity="0.15"/>
+    <circle cx="520" cy="180" r="20" fill="#FFFFFF" opacity="0.15"/>
+    <circle cx="100" cy="780" r="40" fill="#FFFFFF" opacity="0.15"/>
+    <circle cx="500" cy="820" r="25" fill="#FFFFFF" opacity="0.15"/>
+    
+    <!-- 装饰性小星星 -->
+    <g opacity="0.2">
+        <path d="M150,200 L155,215 L170,215 L158,223 L163,238 L150,230 L137,238 L142,223 L130,215 L145,215 Z" fill="#FFFFFF"/>
+        <path d="M450,750 L455,765 L470,765 L458,773 L463,788 L450,780 L437,788 L442,773 L430,765 L445,765 Z" fill="#FFFFFF"/>
+    </g>
+
+    <!-- 可爱的书本插图 -->
+    <g transform="translate(220, 200)" filter="url(#shadow)">
+        <!-- 打开的书 -->
+        <path d="M0,50 L80,30 L80,150 L0,170 Z" fill="#FFFFFF" opacity="0.95"/>
+        <path d="M80,30 L160,50 L160,170 L80,150 Z" fill="#FFFFFF" opacity="0.85"/>
+        
+        <!-- 书页线条 -->
+        <line x1="15" y1="60" x2="65" y2="52" stroke="#FFB75E" stroke-width="2" opacity="0.6"/>
+        <line x1="15" y1="80" x2="65" y2="72" stroke="#FFB75E" stroke-width="2" opacity="0.6"/>
+        <line x1="15" y1="100" x2="65" y2="92" stroke="#FFB75E" stroke-width="2" opacity="0.6"/>
+        
+        <line x1="95" y1="52" x2="145" y2="60" stroke="#FFB75E" stroke-width="2" opacity="0.6"/>
+        <line x1="95" y1="72" x2="145" y2="80" stroke="#FFB75E" stroke-width="2" opacity="0.6"/>
+        <line x1="95" y1="92" x2="145" y2="100" stroke="#FFB75E" stroke-width="2" opacity="0.6"/>
+        
+        <!-- 爱心装饰 -->
+        <path d="M80,60 Q70,45 60,50 Q50,55 55,65 L80,90 L105,65 Q110,55 100,50 Q90,45 80,60 Z" 
+              fill="#FF6B6B" opacity="0.8"/>
+    </g>
+
+    <!-- 主标题 - 更轻松的字体感觉 -->
+    <text x="300" y="450" 
+          font-family="Arial, Helvetica, sans-serif" 
+          font-weight="300" 
+          font-size="42" 
+          fill="#FFFFFF" 
+          text-anchor="middle"
+          letter-spacing="2">
+        The Art of
+    </text>
+    
+    <text x="300" y="520" 
+          font-family="Arial, Helvetica, sans-serif" 
+          font-weight="bold" 
+          font-size="68" 
+          fill="#FFFFFF" 
+          text-anchor="middle"
+          letter-spacing="1">
+        Simple
+    </text>
+    
+    <text x="300" y="590" 
+          font-family="Arial, Helvetica, sans-serif" 
+          font-weight="bold" 
+          font-size="68" 
+          fill="#FFFFFF" 
+          text-anchor="middle"
+          letter-spacing="1">
+        Reading
+    </text>
+
+    <!-- 波浪形装饰线 -->
+    <path d="M150,640 Q180,630 210,640 T270,640 T330,640 T390,640 T450,640" 
+          stroke="#FFFFFF" 
+          stroke-width="3" 
+          fill="none" 
+          opacity="0.6"
+          stroke-linecap="round"/>
+
+    <!-- 副标题 -->
+    <text x="300" y="700" 
+          font-family="Arial, Helvetica, sans-serif" 
+          font-weight="300" 
+          font-size="22" 
+          fill="#FFFFFF" 
+          text-anchor="middle"
+          letter-spacing="3">
+        DISCOVER THE JOY
+    </text>
+    
+    <text x="300" y="735" 
+          font-family="Arial, Helvetica, sans-serif" 
+          font-weight="300" 
+          font-size="22" 
+          fill="#FFFFFF" 
+          text-anchor="middle"
+          letter-spacing="3">
+        OF READING
+    </text>
+
+    <!-- 底部标签样式 -->
+    <rect x="220" y="790" width="160" height="40" rx="20" fill="#FFFFFF" opacity="0.25"/>
+    <text x="300" y="817" 
+          font-family="Arial, Helvetica, sans-serif" 
+          font-size="18" 
+          fill="#FFFFFF" 
+          text-anchor="middle"
+          font-weight="500">
+        Simple Read
+    </text>
+</svg>
